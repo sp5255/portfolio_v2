@@ -16,7 +16,7 @@ const Home = () => {
             </p>
             <a
               className="secondary-btn home__resume-btn"
-              href="./Sachin_pundir_resume_5.4.pdf"
+              href="./Sachin_Pundir_Resume.pdf"
               download="Sachin_pundir_resume"
             >
               Resume
