@@ -11,7 +11,7 @@ const Home = () => {
             <p>Hi, I'm</p>
             <p>Sachin Pundir</p>
             <p>
-              a Software Engineer with 2.5+ years of experience turning ideas
+              a Software Engineer with {`${new Date().getFullYear() - 2022}`}+ years of experience turning ideas
               into seamless, user-friendly digital experiences
             </p>
             <a
