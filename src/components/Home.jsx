@@ -11,13 +11,16 @@ const Home = () => {
             <p>Hi, I'm</p>
             <p>Sachin Pundir</p>
             <p>
-              a Software Engineer with {`${new Date().getFullYear() - 2022}`}+ years of experience turning ideas
-              into seamless, user-friendly digital experiences
+              A Software Engineer with{" "}
+              {/* {`${new Date().getFullYear() - 2022}`} */} 4.5 years of
+              experience turning ideas into seamless, user-friendly digital
+              experiences
             </p>
             <a
               className="secondary-btn home__resume-btn"
-              href="./Sachin_Pundir_Resume.pdf"
-              download="Sachin_pundir_resume"
+              href="https://drive.google.com/file/d/1qGjyGGMyI9gr5tlK4ygl_1LqL0vvWI_Q/preview"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Resume
             </a>

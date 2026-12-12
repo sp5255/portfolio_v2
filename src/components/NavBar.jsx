@@ -18,11 +18,11 @@ const NavBar = () => {
           </li>
           <li>
             {" "}
-            <a href="#skills">Skills </a>{" "}
+            <a href="#experience">Experience </a>{" "}
           </li>
           <li>
             {" "}
-            <a href="#experience">Experience </a>{" "}
+            <a href="#skills">Skills </a>{" "}
           </li>
           <li>
             {" "}

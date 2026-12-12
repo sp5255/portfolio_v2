@@ -22,7 +22,7 @@ const AboutMe = () => {
             </p>
             <p className="about__content">
               Greeting! i'm on journey as a Frontend Software Engineer,
-              sculpting digital landscapes for 2.5+ years, currently at
+              sculpting digital landscapes for 3+ years at
               Browserstack. My educational background inludes MCA & B.Sc in
               Mathematics, enriching my coding odyssey with a solid foundation
               in C++/JS, Data Structures and OOPS. Join me in this exploration

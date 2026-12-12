@@ -11,16 +11,23 @@ export const Work = () => {
 
         <div>
           <div>
+           
             <div className="work-exp">
-              <div className="work-exp__details right right-section">
-                <h6 className="work-exp__period">Jun 2023 - Present</h6>
+              <div className="left-section work-year">
+               
+                Jun 2023 - Sep 2026
+              </div>
+              <div className="hr-divider">
+                <div className="work-exp__icon-wrapper">
+                  <BrowserstackLogo height={35} width={35} />
+                </div>
+              </div>
+              <div className="work-exp__details left">
+                 <h6 className="work-exp__period">Jun 2023 - Sep 2026</h6>
                 <h4>Frontend Software Engineer</h4>
                 <h5>Browserstack</h5>
 
-                {/* <div className="work-exp__sub-heading">
-                  <h5>Radiansys </h5>
-                  <p className="work-exp__period">Apr 2022 - Jun 2023</p>
-                </div> */}
+                
                 <ul className="work-exp__points">
                   <li>
                     <span>Real-Time Dynamic Search:</span> Led the development
@@ -47,15 +54,6 @@ export const Work = () => {
                     it easier for users to find support.
                   </li>
                 </ul>
-              </div>
-              <div className="hr-divider">
-                <div className="work-exp__icon-wrapper">
-                  <BrowserstackLogo height={35} width={35} />
-                </div>
-              </div>
-              <div className="work-year right-section">
-                {" "}
-                Jun 2023 - Present{" "}
               </div>
             </div>
             <div className="work-exp">
