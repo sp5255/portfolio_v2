@@ -12,9 +12,10 @@ import { createTimeline, stagger } from "animejs";
 import { useCallback, useEffect, useRef } from "react";
 
 const PARTS: { text: string; accent?: boolean }[] = [
-  { text: "SP" },
+  { text: "SACHIN" },
   { text: "_", accent: true },
-  { text: " / SYSTEMS" },
+  { text: " / PUNDIR" },
+  
 ];
 
 export default function Logo() {
@@ -52,7 +53,9 @@ export default function Logo() {
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
     if (reduce) {
       root
         .querySelectorAll<HTMLElement>("[data-char]")
@@ -70,8 +73,8 @@ export default function Logo() {
     <a
       ref={rootRef}
       href="#top"
-      className="brand"
-      aria-label="SP_ / Systems"
+      className="brand tracking-wider"
+      aria-label="Sachin_ / Pundir"
       onMouseEnter={play}
     >
       {PARTS.map((part, pi) =>

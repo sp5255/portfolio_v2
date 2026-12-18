@@ -61,7 +61,6 @@ div[id] {
 }
 .brand {
   font-weight: 850;
-  letter-spacing: -0.6px;
   font-size: 17px;
   display: inline-flex;
   white-space: nowrap;
@@ -405,4 +404,27 @@ h3 {
   .blink {
     animation: none;
   }
+}
+
+/* scrollbar styles */
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    var(--panel),
+    var(--accent)
+  );
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
 }

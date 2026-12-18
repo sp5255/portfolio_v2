@@ -9,25 +9,29 @@ import Hero from "@/components/Hero";
 import SmoothScroll from "@/components/SmoothScroll";
 import Stats from "@/components/Stats";
 import TechnicalSkills from "@/components/TechSkills";
+import { AnimationProvider } from "@/components/landing-animation/AnimationProvider";
+import LandingAnimation from "@/components/landing-animation/LandingAnimation";
 
 export default function Home() {
   return (
     <SmoothScroll>
-      <div id="top">
-        <Header />
-        <main className="page">
-          <Hero />
-          <Stats />
-          <About />
-          <CaseStudies />
-          <Connect />
-          <Experience />
-          <TechnicalSkills />
-
-          <Contact />
-          <Footer />
-        </main>
-      </div>
+      <AnimationProvider>
+        <div id="top">
+          <Header />
+          <main className="page">
+            <Hero />
+            <Stats />
+            <About />
+            <CaseStudies />
+            <Connect />
+            <Experience />
+            <TechnicalSkills />
+            <Contact />
+            <Footer />
+          </main>
+        </div>
+        <LandingAnimation />
+      </AnimationProvider>
     </SmoothScroll>
   );
 }
