@@ -6,7 +6,7 @@ export const PROFILE = {
   connectDemo: "https://chat-app-sachin-9cfe.vercel.app/",
   connectSource: "https://github.com/sp5255/chat-app",
   resume:
-    "https://drive.google.com/file/d/1qGjyGGMyI9gr5tlK4ygl_1LqL0vvWI_Q/preview",
+    "https://drive.google.com/file/d/1qGjyGGMyI9gr5tlK4ygl_1LqL0vvWI_Q/view",
 };
 
 export const NAV = [

@@ -10,7 +10,9 @@ export default function Contact() {
       <RevealLines
         lines={[
           "Let's build something",
-          <span className="accent">meaningful.</span>,
+          <span key="meaningful" className="accent">
+            meaningful.
+          </span>,
         ]}
       />
       <Reveal delay={0.2}>
@@ -29,6 +31,15 @@ export default function Contact() {
             rel="noopener"
           >
             LinkedIn ↗
+          </a>
+          <a
+            className="inline-block rounded border border-(--line) px-5 py-3.5 text-[13px] font-extrabold text-(--fg) transition duration-200 hover:-translate-y-0.5 hover:border-(--accent)"
+            href={PROFILE.resume}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View resume (PDF, opens in new tab)"
+          >
+            View resume ↗
           </a>
         </div>
       </Reveal>

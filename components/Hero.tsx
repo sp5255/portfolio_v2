@@ -1,3 +1,4 @@
+import { PROFILE } from "@/lib/data";
 import { Reveal, RevealLines, StaggerGroup, StaggerItem } from "./motion";
 
 export default function Hero() {
@@ -25,13 +26,28 @@ export default function Hero() {
             and scalable product interfaces.
           </p>
         </Reveal>
-        <Reveal delay={0.7}>
-          <div className="actions">
-            <a className="action" href="#work">
-              Inspect the systems ↓
-            </a>
-          </div>
-        </Reveal>
+        <div className="flex gap-4 flex-wrap">
+          <Reveal delay={0.7}>
+            <div className="actions">
+              <a className="action" href="#work">
+                Inspect the systems ↓
+              </a>
+            </div>
+          </Reveal>
+          <Reveal delay={0.7}>
+            <div className="actions">
+              <a
+                className="inline-block rounded border border-(--line) px-5 py-3.5 text-[13px] font-extrabold text-(--fg) transition duration-200 hover:-translate-y-0.5 hover:border-(--accent)"
+                href={PROFILE.resume}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View resume (PDF, opens in new tab)"
+              >
+                View resume ↗
+              </a>
+            </div>
+          </Reveal>
+        </div>
       </div>
 
       <StaggerGroup className="architecture" stagger={0.12} delay={0.3}>
@@ -56,7 +72,9 @@ export default function Hero() {
           <StaggerItem className="node">WebSockets</StaggerItem>
         </div>
         <StaggerItem className="arrow">↓</StaggerItem>
-        <StaggerItem className="node accent">Reliable product systems</StaggerItem>
+        <StaggerItem className="node accent">
+          Reliable product systems
+        </StaggerItem>
       </StaggerGroup>
     </section>
   );
