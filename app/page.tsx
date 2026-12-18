@@ -8,7 +8,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import SmoothScroll from "@/components/SmoothScroll";
 import Stats from "@/components/Stats";
-import Tech from "@/components/Tech";
+import TechnicalSkills from "@/components/TechSkills";
 
 export default function Home() {
   return (
@@ -22,7 +22,7 @@ export default function Home() {
           <CaseStudies />
           <Connect />
           <Experience />
-          <Tech />
+          <TechnicalSkills />
 
           <Contact />
           <Footer />
