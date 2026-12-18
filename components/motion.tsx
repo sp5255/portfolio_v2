@@ -2,7 +2,7 @@
 
 import { animate, motion, useInView, type Variants } from "motion/react";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Ref, useEffect, useRef, useState, type ReactNode } from "react";
 import { useAnimationReady } from "./landing-animation/AnimationProvider";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -43,7 +43,7 @@ export function Reveal({
 
   return (
     <M
-      ref={ref}
+      ref={ref as Ref<HTMLDivElement> | undefined}
       id={id}
       className={className}
       initial={{ opacity: 0, y }}
